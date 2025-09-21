@@ -1,0 +1,300 @@
+Q1) Following figures are formed by joining six unit squares. Which figure has the smallest perimeter in Fig. 6.4? (i) (ii) (iii) (iv) Fig. 6.4 (A) (ii) (B) (iii) (C) (iv) (D) (i)
+A1) D -> (i)
+
+------------------------------------------------------------
+
+Q2) A square shaped park ABCD of side 100m has two equal rectangular flower beds each of size 10m × 5m (Fig. 6.5). Length of the boundary of the remaining park is (A) 360m (B) 400m (C) 340m (D) 460m
+A2) B -> 400m
+
+------------------------------------------------------------
+
+Q3) The side of a square is 10cm. How many times will the new perimeter become if the side of the square is doubled? (A) 2 times (B) 4 times (C) 6 times (D) 8 times
+A3) A -> 2 times
+
+------------------------------------------------------------
+
+Q4) Length and breadth of a rectangular sheet of paper are 20cm and 10cm, respectively. A rectangular piece is cut from the sheet as shown in Fig. 6.6. Which of the following statements is correct for the remaining sheet? 10cm 20cm 5cm 2cm Fig. 6.6 (A) Perimeter remains same but area changes. Fig. 6.5 5m 100m 10m (B) A (D) C   (B) Area remains the same but perimeter changes. (C) Both area and perimeter are changing. (D) Both area and perimeter remain the same.
+A4) A -> Perimeter remains same but area changes. Fig. 6.5 5m 100m 10m
+
+------------------------------------------------------------
+
+Q5) Two regular Hexagons of perimeter 30cm each are joined as shown in Fig. 6.7. The perimeter of the new figure is (A) 65cm (B) 60cm (C) 55cm (D) 50cm
+A5) D -> 50cm
+
+------------------------------------------------------------
+
+Q6) In Fig. 6.8 which of the following is a regular polygon? All have equal side except (i) (i) (ii) (iii) (iv) Fig. 6.8 (A) (i) (B) (ii) (C) (iii) (D) (iv)
+A6) B -> (ii) (
+
+------------------------------------------------------------
+
+Q7) Match the shapes (each sides measures 2cm) in column I with the corresponding perimeters in column II: Column I Column II (A) (i) 16cm (B) (ii) 20cm (C) (iii) 24cm (D) (iv) 28cm (v) 32cm Fig. 6.7  
+A7) No Answer Found
+
+------------------------------------------------------------
+
+Q8) Match the following Shapes Perimeter (A) 6 4 rectangle (i) 10 (B) 5 square (ii) 18 (C) 6 6 6 equilateraltriangle (iii) 20 (D) 2 4 isoscelestriangle 4 (iv) 25 In questions 9 to 13, fill in the blanks to make the statements true.
+A8) No Answer Found
+
+------------------------------------------------------------
+
+Q9) Perimeter of the shaded portion in Fig. 6.9 is (A) B (C) D E F G N M H AB + _ + _ + _ + _ + _ + _ + HA Fig. 6.9
+A9) No Answer Found
+
+------------------------------------------------------------
+
+Q10) The amount of region enclosed by a plane closed figure is called its _________.
+A10) Area.
+
+------------------------------------------------------------
+
+Q11) Area of a rectangle with length 5cm and breadth 3cm is _________.
+A11) 4.2018 160  EXEMPLAR PROBLEMS ANSWERS, (b)Dimensions Perimeter in cm in cm2 36 × 1 74 18 × 2 40 12 × 3 30 9 × 4 26 6 × 6 24
+
+------------------------------------------------------------
+
+Q12) A rectangle and a square have the same perimeter (Fig. 6.10). (a) The area of the rectangle is _________. (b) The area of the square is _________. Fig. 6.10 2 6  
+A12) a)12sq units, (b)16sq units
+
+------------------------------------------------------------
+
+Q13) (a) 1m = _________ cm. (b) 1sqcm = _________ cm × 1cm. (c) 1sqm = 1m × _________ m = 100cm × _________ cm. (d) 1sqm = _________ sqcm. In questions 14 to 20, state which of the statements are true and which are false.
+A13) a) 100, (b)1, (c)1, 100, (d)10000
+
+------------------------------------------------------------
+
+Q14) If length of a rectangle is halved and breadth is doubled then the area of the rectangle obtained remains same.
+A14) T
+
+------------------------------------------------------------
+
+Q15) Area of a square is doubled if the side of the square is doubled.
+A15) F
+
+------------------------------------------------------------
+
+Q16) Perimeter of a regular octagon of side 6cm is 36cm.
+A16) F
+
+------------------------------------------------------------
+
+Q17) A farmer who wants to fence his field, must find the perimeter of the field.
+A17) T
+
+------------------------------------------------------------
+
+Q18) An engineer who plans to build a compound wall on all sides of a house must find the area of the compound.
+A18) F
+
+------------------------------------------------------------
+
+Q19) To find the cost of painting a wall we need to find the perimeter of the wall.
+A19) F
+
+------------------------------------------------------------
+
+Q20) To find the cost of a frame of a picture, we need to find the perimeter of the picture.
+A20) T
+
+------------------------------------------------------------
+
+Q21) Four regular hexagons are drawn so as to form the design as shown in Fig. 6.11. If the perimeter of the design is 28cm, find the length of each side of the hexagon.
+A21) 2cm
+
+------------------------------------------------------------
+
+Q22) Perimeter of an isosceles triangle is 50cm. If one of the two equal sides is 18cm, find the third side.
+A22) 14cm
+
+------------------------------------------------------------
+
+Q23) Length of a rectangle is three times its breadth. Perimeter of the rectangle is 40cm. Find its length and width.
+A23) 15cm, 5cm
+
+------------------------------------------------------------
+
+Q24) Now write factors of 24 by observing the rectangles formed in Q9. Similarly take 48 unit squares and try to write all the factors of 48 using these squares. Activity 7: On a squared paper, draw two rectangles with same perimeter but different areas. Draw two other rectangles which have same area but different perimeters.
+A24) 17m
+
+------------------------------------------------------------
+
+Q25) The region given in Fig. 6.13 is measured by taking as a unit. What is the area of the region?
+A25) 13sq units
+
+------------------------------------------------------------
+
+Q26) Tahir measured the distance around a square field as 200 rods (lathi). Later he found that the length of this rod was 140cm. Find the side of this field in metres.
+A26) 70m
+
+------------------------------------------------------------
+
+Q27) The length of a rectangular field is twice its breadth. Jamal jogged around it four times and covered a distance of 6km. What is the length of the field?
+A27) 500m
+
+------------------------------------------------------------
+
+Q28) Three squares are joined together as shown in Fig. 6.14. Their sides are 4cm, 10cm and 3cm. Find the perimeter of the figure.
+A28) 54cm
+
+------------------------------------------------------------
+
+Q29) In Fig. 6.15 all triangles are equilateral and AB = 8 units. Other triangles have been formed by taking the mid points of the sides. What is the perimeter of the figure?
+A29) 44 Units
+
+------------------------------------------------------------
+
+Q30) Length of a rectangular field is 250m and width is 150m. Anuradha runs around this field 3 times. How far did she run? How many times she should run around the field to cover a distance of 4km?
+A30) 2km 400m, 5 times
+
+------------------------------------------------------------
+
+Q31) Bajinder runs ten times around a square track and covers 4km. Find the length of the track. Fig. 6.12 Fig. 6.13 Fig. 6.14 4cm 10cm 3cm (A) 4 1 1 4 (B) C Fig. 6.15  
+A31) 400m
+
+------------------------------------------------------------
+
+Q32) The lawn in front of Molly’s house is 12m× 8m, whereas the lawn in front of Dolly’s house is 15m×5m. A bamboo fencing is built around both the lawns. How much fencing is required for both?
+A32) 80m
+
+------------------------------------------------------------
+
+Q33) The perimeter of a regular pentagon is 1540cm. How long is its each side?
+A33) 308cm
+
+------------------------------------------------------------
+
+Q34) The perimeter of a triangle is 28cm. One of it’s sides is 8cm. Write all the sides of the possible isosceles triangles with these measurements.
+A34) No Answer Found
+
+------------------------------------------------------------
+
+Q35) The length of an aluminium strip is 40cm. If the lengths in cm are measured in natural numbers, write the measurement of all the possible rectangular frames which can be made out of it. (For example, a rectangular frame with 15cm length and 5cm breadth can be made from this strip.)
+A35) 1cm × 19cm, 2cm × 18cm, 3cm × 17cm, 4cm × 16cm, 5cm × 15cm, 6cm × 14cm, 7cm × 13cm, 8cm × 12cm, 9cm × 11cm, 10cm × 10cm
+
+------------------------------------------------------------
+
+Q36) Base of a tent is a regular hexagon of perimeter 60cm. What is the length of each side of the base?
+A36) 10cm
+
+------------------------------------------------------------
+
+Q37) In an exhibition hall, there are 24 display boards each of length 1m 50cm and breadth 1m. There is a 100m long aluminium strip, which is used to frame these boards. How many boards will be framed using this strip? Find also the length of the aluminium strip required for the remaining boards.
+A37) 20, 20m
+
+------------------------------------------------------------
+
+Q38) In the above question, how many square metres of cloth is required to cover all the display boards? What will be the length in m of the cloth used, if its breadth is 120cm?
+A38) 36sq m, 30m
+
+------------------------------------------------------------
+
+Q39) What is the length of outer boundary of the park shown in Fig. 6.16? What will be the total cost of fencing it at the rate of Rs 20 per metre? There is a rectangular flower bed in the center of the park. Find the cost of manuring the flower bed at the rate of Rs 50 per square metre. 200m 260m 300m 80m 300m 200m 80m 100m Fig. 6.16  
+A39) 1340m, Rs 26800, Rs 400000
+
+------------------------------------------------------------
+
+Q40) Total cost of fencing the park shown in Fig. 6.17 is Rs 55000. Find the cost of fencing per metre. 270m (A) B 280m 150m 180m 120m 100m Fig. 6.17
+A40) Rs 50
+
+------------------------------------------------------------
+
+Q41) In Fig. 6.18 each square is of unit length (a) What is the perimeter of the rectangle ABCD? (b) What is the area of the rectangle ABCD? (c) Divide this rectangle into ten parts of equal area by shading squares. (Two parts of equal area are shown here) (d) Find the perimeter of each part which you have divided. Are they all equal?
+A41) a) 32 units, (b)60 units
+
+------------------------------------------------------------
+
+Q42) Rectangular wall MNOP of a kitchen is covered with square tiles of 15cm length (Fig. 6.19). Find the area of the wall. M N P O Fig. 6.19 Fig. 6.18 (A) B (D) C 100 EXEMPLAR PROBLEMS UNIT-6
+A42) 6300sq cm
+
+------------------------------------------------------------
+
+Q43) Length of a rectangular field is 6 times its breadth. If the length of the field is 120cm, find the breadth and perimeter of the field.
+A43) 20cm, 280cm
+
+------------------------------------------------------------
+
+Q44) Anmol has a chart paper of measure 90cm × 40cm, whereas Abhishek has one which measures 50cm × 70cm. Which will cover more area on the table and by how much?
+A44) No Answer Found
+
+------------------------------------------------------------
+
+Q45) A rectangular path of 60m length and 3m width is covered by square tiles of side 25cm. How many tiles will there be in one row along its width? How many such rows will be there? Find the number of tiles used to make this path?
+A45) 12, 240, 2880
+
+------------------------------------------------------------
+
+Q46) How many square slabs each with side 90cm are needed to cover a floor of area 81sqm.
+A46) 100
+
+------------------------------------------------------------
+
+Q47) The length of a rectangular field is 8m and breadth is 2m. If a square field has the same perimeter as this rectangular field, find which field has the greater area.
+A47) Square field
+
+------------------------------------------------------------
+
+Q48) Parmindar walks around a square park once and covers 800m. What will be the area of this park?
+A48) 40000sq m
+
+------------------------------------------------------------
+
+Q49) The side of a square is 5cm. How many times does the area increase, if the side of the square is doubled?
+A49) 4 times
+
+------------------------------------------------------------
+
+Q50) Amita wants to make rectangular cards measuring 8cm × 5cm. She has a square chart paper of side 60cm. How many complete cards can she make from this chart? What area of the chart paper will be left?
+A50) 84, 240cm2
+
+------------------------------------------------------------
+
+Q51) A magazine charges Rs 300 per 10sqcm area for advertising. A company decided to order a half page advertisment. If each page of the magazine is 15cm × 24cm, what amount will the company has to pay for it?
+A51) Rs 5400
+
+------------------------------------------------------------
+
+Q52) The perimeter of a square garden is 48m. A small flower bed covers 18sqm area inside this garden. What is the area of the garden that is not covered by the flower bed? What fractional part of the garden is covered by flower bed? Find the ratio of the area covered by the flower bed and the remaining area.
+A52) 126sq m, 1 8, 1:7
+
+------------------------------------------------------------
+
+Q53) Perimeter of a square and a rectangle is same. If a side of the square is 15cm and one side of the rectangle is 18cm, find the area of the rectangle.  
+A53) 216sq cm
+
+------------------------------------------------------------
+
+Q54) A wire is cut into several small pieces. Each of the small pieces is bent into a square of side 2cm. If the total area of the small squares is 28 square cm, what was the original length of the wire?
+A54) 56 cm
+
+------------------------------------------------------------
+
+Q55) Divide the park shown in Fig. 6.17 of question 40 into two rectangles. Find the total area of this park. If one packet of fertilizer is used for 300sqm, how many packets of fertilizer are required for the whole park?
+A55) 212
+
+------------------------------------------------------------
+
+Q56) The area of a rectangular field is 1600sqm. If the length of the field is 80m, find the perimeter of the field.
+A56) 20m
+
+------------------------------------------------------------
+
+Q57) The area of each square on a chess board is 4sqcm. Find the area of the board. (a) At the beginning of game when all the chess men are put on the board, write area of the squares left unoccupied. (b) Find the area of the squares occupied by chess men.
+A57) 256sq m, (a)128sq m,, (b)128sq m Dimensions Area in cm in cm2 12 × 6 72 11 × 7 77 10 × 8 80 9 × 9 81
+
+------------------------------------------------------------
+
+Q58) (a) Find all the possible dimensions (in natural numbers) of a rectangle with a perimeter 36cm and find their areas. (b) Find all the possible dimensions (in natural numbers) of a rectangle with an area of 36sqcm, and find their perimeters.
+A58) No Answer Found
+
+------------------------------------------------------------
+
+Q59) Find the area and Perimeter of each of the following figures, if area of each small square is 1sqcm. (i) (ii) (iii) Fig. 6.20   Fig. 6.22
+A59) Area: (i) 11cm2  (ii) 13cm2 (iii) 13cm2 Perimeter: (i) 18cm   (ii) 28cm (iii) 28cm
+
+------------------------------------------------------------
+
+Q60) What is the area of each small square in the Fig. 6.21 if the area of entire figure is 96sqcm. Find the perimeter of the figure. Fig. 6.21  Activity 1: Take 36 square cards each of unit length. In how many ways can you put them together to form a rectangle? One is done for you (Fig. 6.22). Which arrangement will make a rectangle of greatest perimeter and which arrangement will make a rectangle of least perimeter? Activity 2: Copy the triangular region in Fig. 6.23 (a). Use it as a unit to measure the area of each polygon in Fig. 6.23 (b), (c) and (d)) (a) (b) (c) (d) Fig. 6.23 Activity 3: If = 10sq units   Find how many such triangles will cover the following figures (Fig. 6.24) (a) (b) (c) (d) Fig. 6.24 Activity 4: Measure the following region in Fig. 6.25. Use the rectangular region of Q.25 as the unit of measure. Fig. 6.25 Copy the rectangular unit on cardboard and cut it out, so that you can use it. Activity 5: Using the same unit as in Q.25 measure these regions. (Fig. 6.26) (a)   (b) (c) (d) (e) Fig. 6.26 Activity 6: Area of the rectangle shown in Activity 1 is 24sq units. Its length is 6 units and breadth is 4 units. We can also write 24 = 6 × 4 which means that 6 and 4 are factors of
+A60) 4sq cm, 34cm
+
+------------------------------------------------------------
+

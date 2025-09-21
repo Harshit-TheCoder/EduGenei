@@ -1,0 +1,415 @@
+Q1) Every integer less than 0 has the sign (A) + (B) – (C) × (D) ÷
+A1) B -> –
+
+------------------------------------------------------------
+
+Q2) The integer ‘5 units to the right of 0 on the number line’ is (A) +5 (B) –5 (C) +4 (D) – 4
+A2) A -> +5
+
+------------------------------------------------------------
+
+Q3) The predecessor of the integer –1 is (A) 0 (B) 2 (C) –2 (D) 1
+A3) 0
+
+------------------------------------------------------------
+
+Q4) Number of integers lying between –1 and 1 is (A) 1 (B) 2 (C) 3 (D) 0
+A4) A -> 1
+
+------------------------------------------------------------
+
+Q5) Number of whole numbers lying between –5 and 5 is (A) 10 (B) 3 (C) 4 (D) 5
+A5) D -> 5
+
+------------------------------------------------------------
+
+Q6) The greatest integer lying between –10 and –15 is (A) –10 (B) –11 (C) –15 (D) –14 46 EXEMPLAR PROBLEMS UNIT-3
+A6) 7
+
+------------------------------------------------------------
+
+Q7) The least integer lying between –10 and –15 is (A) –10 (B) –11 (C) –15 (D) –14
+A7) D -> –14
+
+------------------------------------------------------------
+
+Q8) On the number line, the integer 5 is located (A) to the left of 0 (B) to the right of 0 (C) to the left of 1 (D) to the left of –2
+A8) 72
+
+------------------------------------------------------------
+
+Q9) In which of the following pairs of integers, the first integer is not on the left of the other integer on the number line? (A) (–1, 10) (B) (–3, –5) (C) (–5, –3) (D) (–6, 0)
+A9) B -> (–3, –5) (
+
+------------------------------------------------------------
+
+Q10) The integer with negative sign (–) is always less than (A) 0 (B) –3 (C) –1 (D) –2
+A10) A -> 0
+
+------------------------------------------------------------
+
+Q11) An integer with positive sign (+) is always greater than (A) 0 (B) 1 (C) 2 (D) 3
+A11) 4.2018 154  EXEMPLAR PROBLEMS ANSWERS
+
+------------------------------------------------------------
+
+Q12) The successor of the predecessor of –50 is (A) –48 (B) –49 (C) –50 (D) –51
+A12) C -> –50
+
+------------------------------------------------------------
+
+Q13) The additive inverse of a negative integer (A) is always negative (B) is always positive (C) is the same integer (D) zero
+A13) B -> is always positive
+
+------------------------------------------------------------
+
+Q14) Amulya and Amar visited two places A and B respectively in Kashmir and recorded the minimum temperatures on a particular day as –4°C at A and –1°C at B. Which of the following statement is true? (A) A is cooler than B (B) B is cooler than A (C) There is a difference of 2°C in the temperature (D) The temperature at A is 4°C higher than that at B.
+A14) A -> A is cooler than B
+
+------------------------------------------------------------
+
+Q15) When a negative integer is subtracted from another negative integer, the sign of the result (A) is always negative (B) is always positive (C) is never negative (D) depends on the numerical value of the integers INTEGERS 47 MATHEMATICS
+A15) D -> depends on the numerical value of the integers INTEGERS 47 MATHEMATICS
+
+------------------------------------------------------------
+
+Q16) The statement “When an integer is added to itself, the sum is greater than the integer” is (A) always true (B) never true (C) true only when the integer is positive (D) true for non-negative integers
+A16) C -> true only when the integer is positive
+
+------------------------------------------------------------
+
+Q17) Which of the following shows the maximum rise in temperature? (A) 0°C to 10°C (B) –4°C to 8°C (C) –15°C to –8°C (D) –7°C to 0°C In questions 18 to 39, state whether the given statements are true (T) or false (F) :
+A17) B -> –4°C to 8°C
+
+------------------------------------------------------------
+
+Q18) The smallest natural number is zero.
+A18) F
+
+------------------------------------------------------------
+
+Q19) Zero is not an integer as it is neither positive nor negative.
+A19) F
+
+------------------------------------------------------------
+
+Q20) The sum of all the integers between –5 and –1 is –6.
+A20) F
+
+------------------------------------------------------------
+
+Q21) The successor of the integer 1 is 0.
+A21) F
+
+------------------------------------------------------------
+
+Q22) Every positive integer is larger than every negative integer.
+A22) T
+
+------------------------------------------------------------
+
+Q23) The sum of any two negative integers is always greater than both the integers.
+A23) F
+
+------------------------------------------------------------
+
+Q24) The sum of any two negative integers is always smaller than both the integers.
+A24) T
+
+------------------------------------------------------------
+
+Q25) The sum of any two positive integers is greater than both the integers.
+A25) T
+
+------------------------------------------------------------
+
+Q26) All whole numbers are integers.
+A26) T
+
+------------------------------------------------------------
+
+Q27) All integers are whole numbers.
+A27) F
+
+------------------------------------------------------------
+
+Q28) Since 5 > 3, therefore –5 > –3
+A28) F
+
+------------------------------------------------------------
+
+Q29) Zero is less than every positive integer.
+A29) T
+
+------------------------------------------------------------
+
+Q30) Zero is larger than every negative integer.
+A30) T
+
+------------------------------------------------------------
+
+Q31) Zero is neither positive nor negative.
+A31) T
+
+------------------------------------------------------------
+
+Q32) On the number line, an integer on the right of a given integer is always larger than the integer. 48 EXEMPLAR PROBLEMS UNIT-3
+A32) T
+
+------------------------------------------------------------
+
+Q33) –2 is to the left of –5 on the number line.
+A33) F
+
+------------------------------------------------------------
+
+Q34) The smallest integer is 0.
+A34) F
+
+------------------------------------------------------------
+
+Q35) 6 and –6 are at the same distance from 0 on the number line.
+A35) T
+
+------------------------------------------------------------
+
+Q36) The difference between an integer and its additive inverse is always even.
+A36) T
+
+------------------------------------------------------------
+
+Q37) The sum of an integer and its additive inverse is always zero.
+A37) T
+
+------------------------------------------------------------
+
+Q38) The sum of two negative integers is a positive integer.
+A38) F
+
+------------------------------------------------------------
+
+Q39) The sum of three different integers can never be zero. In questions 40 to 49, fill in the blanks to make the statements true:
+A39) F
+
+------------------------------------------------------------
+
+Q40) On the number line, –15 is to the _______ of zero.
+A40) Left
+
+------------------------------------------------------------
+
+Q41) On the number line, 10 is to the _______ of zero.
+A41) Right
+
+------------------------------------------------------------
+
+Q42) The additive inverse of 14 is _______.
+A42) No Answer Found
+
+------------------------------------------------------------
+
+Q43) The additive inverse of –1 is _______.
+A43) 1
+
+------------------------------------------------------------
+
+Q44) The additive inverse of 0 is _______.
+A44) 0
+
+------------------------------------------------------------
+
+Q45) The number of integers lying between –5 and 5 is _______.
+A45) 9
+
+------------------------------------------------------------
+
+Q46) (–11) + (–2) + (–1) = _______.
+A46) No Answer Found
+
+------------------------------------------------------------
+
+Q47) _______ + (–11) + 111 = 130
+A47) 30
+
+------------------------------------------------------------
+
+Q48) (–80) + 0 + (–90) = _______
+A48) No Answer Found
+
+------------------------------------------------------------
+
+Q49) _______ –3456 = –8910 In questions 50 to 58, fill in the blanks using <, = or > :
+A49) No Answer Found
+
+------------------------------------------------------------
+
+Q50) (–11) + (–15) _______ 11 + 15
+A50) No Answer Found
+
+------------------------------------------------------------
+
+Q51) (–71) + (+9) _______ (–81) + (–9)
+A51) No Answer Found
+
+------------------------------------------------------------
+
+Q52) 0 _______ 1
+A52) No Answer Found
+
+------------------------------------------------------------
+
+Q53) –60 _______ 50
+A53) No Answer Found
+
+------------------------------------------------------------
+
+Q54) –10 _______ –11
+A54) No Answer Found
+
+------------------------------------------------------------
+
+Q55) –101 _______ –102
+A55) No Answer Found
+
+------------------------------------------------------------
+
+Q56) (–2) + (–5) + (–6) _______ (–3) + (–4) + (–6)
+A56) No Answer Found
+
+------------------------------------------------------------
+
+Q57) 0 _______ –2
+A57) No Answer Found
+
+------------------------------------------------------------
+
+Q58) 1 + 2 + 3 _______ (–1) + (–2) + (–3)  
+A58) No Answer Found
+
+------------------------------------------------------------
+
+Q59) Match the items of Column I with that of Column II: Column I Column II (i) The additive inverse of +2 (A) 0 (ii) The greatest negative integer (B)–2 (iii) The greatest negative even integer (C)2 (iv) The smallest integer greater than every negative integer (D)1 (v) Sum of predecessor and successor of –1 (E)–1
+A59) i) -, (B)(ii) -(E)   (iii) -, (B)(iv) -, (A)(v) -(B
+
+------------------------------------------------------------
+
+Q60) Compute each of the following: (a) 30 + (–25) + (–10) (b) (–20) + (–5) (c) 70 + (–20) + (–30) (d) –50 + (–60) + 50 (e) 1 + (–2) + (– 3) + (– 4) (f) 0 + (– 5) + (– 2) (g) 0 – (–6) – (+6) (h) 0 – 2 – (–2)
+A60) No Answer Found
+
+------------------------------------------------------------
+
+Q61) If we denote the height of a place above sea level by a positive integer and depth below the sea level by a negative integer, write the following using integers with the appropriate signs: (a) 200 m above sea level (b) 100 m below sea level (c) 10 m above sea level (d) sea level
+A61) No Answer Found
+
+------------------------------------------------------------
+
+Q62) Write the opposite of each of the following: (a) Decrease in size (b) Failure (c) Profit of Rs.10 (d) 1000 A.D. (e) Rise in water level (f) 60 km south (g) 10 m above the danger mark of river Ganga (h) 20 m below the danger mark of the river Brahmaputra (i) Winning by a margin of 2000 votes (j) Depositing Rs.100 in the Bank account (k) 20°C rise in temperature.
+A62) No Answer Found
+
+------------------------------------------------------------
+
+Q63) Temperature of a place at 12:00 noon was +5°C. Temperature increased by 3°C in first hour and decreased by 1°C in the second hour. What was the temperature at 2:00 pm? 50 EXEMPLAR PROBLEMS UNIT-3
+A63) No Answer Found
+
+------------------------------------------------------------
+
+Q64) Write the digits 0, 1, 2, 3, ..., 9 in this order and insert ‘+’ or ‘–’ between them to get the result 3.
+A64) No Answer Found
+
+------------------------------------------------------------
+
+Q65) Write the integer which is its own additive inverse.
+A65) 0
+
+------------------------------------------------------------
+
+Q66) Write six distinct integers whose sum is 7.
+A66) No Answer Found
+
+------------------------------------------------------------
+
+Q67) Write the integer which is 4 more than its additive inverse.
+A67) 2
+
+------------------------------------------------------------
+
+Q68) Write the integer which is 2 less than its additive inverse.
+A68) No Answer Found
+
+------------------------------------------------------------
+
+Q69) Write two integers whose sum is less than both the integers.
+A69) No Answer Found
+
+------------------------------------------------------------
+
+Q70) Write two distinct integers whose sum is equal to one of the integers.
+A70) 2, 0 ( any two integers with one of them as
+
+------------------------------------------------------------
+
+Q71) Using number line, how do you compare (a) two negative integers? (b) two positive integers? (c) one positive and one negative integer?
+A71) a), (b)and, (c). The number on the right is greater.
+
+------------------------------------------------------------
+
+Q72) Observe the following : 1 + 2 – 3 + 4 + 5 – 6 – 7 + 8 – 9 = –5 Change one ‘–’ sign as ‘+’ sign to get the sum 9.
+A72) No Answer Found
+
+------------------------------------------------------------
+
+Q73) Arrange the following integers in the ascending order : –2, 1, 0, –3, +4, –5
+A73) No Answer Found
+
+------------------------------------------------------------
+
+Q74) Arrange the following integers in the descending order : –3, 0, –1, –4, –3, –6
+A74) No Answer Found
+
+------------------------------------------------------------
+
+Q75) Write two integers whose sum is 6 and difference is also 6.
+A75) 0, 6
+
+------------------------------------------------------------
+
+Q76) Write five integers which are less than –100 but greater than –150.
+A76) No Answer Found
+
+------------------------------------------------------------
+
+Q77) Write four pairs of integers which are at the same distance from 2 on the number line.
+A77) 1
+
+------------------------------------------------------------
+
+Q78) The sum of two integers is 30. If one of the integers is –42, then find the other.
+A78) No Answer Found
+
+------------------------------------------------------------
+
+Q79) Sum of two integers is –80. If one of the integers is –90, then find the other. INTEGERS 51 MATHEMATICS
+A79) 10
+
+------------------------------------------------------------
+
+Q80) If we are at 8 on the number line, in which direction should we move to reach the integer (a) –5 (b) 11 (c) 0?
+A80) a)  Left, (b)Right, (c)Left
+
+------------------------------------------------------------
+
+Q81) Using the number line, write the integer which is (a) 4 more than –5 (b) 3 less than 2 (c) 2 less than –2
+A81) No Answer Found
+
+------------------------------------------------------------
+
+Q82) Find the value of 49 – (–40) – (–3) + 69
+A82) 161
+
+------------------------------------------------------------
+
+Q83) Subtract –5308 from the sum [(–2100) + (–2001)] (D) Activities Activity I : The faces of two dice are marked +1, +2, +3, +4, +5, +6 and –1, –2, –3, –4, –5, –6, respectively. Two players throw the pair of dice alternately and record the sum of the numbers that turn up each time and keep adding their scores separately. The player whose score reaches 20 or more first, wins the game. (i) What can be the possible scores in a single throw of the pair of dice? (ii) What is the maximum score? (iii) What is the minimum score? (iv) A player gets his score 20 as follows: (5) + (–4) + (6) + (2) + (+5) + (4) + (2) Is he a winner? (v) What is the minimum number of throws needed to win the game? Activity II : Repeat Activity I by taking two dice marked with numbers +1, –2, +3, –4, +5, –6 and –1, +2, –3, +4, –5, +6, respectively.    I. Indians were the first to use negative numbers. Brahmagupta used negative numbers in 628 A.D. He stated rules for operations on negative numbers. European Mathematicians of 16th and 17th century did not accept the idea of negative numbers and referred them as absurd and fiction. John Wallis believed that negative numbers were greater than infinity. II. The scientists believe that the lowest temperature attainable is about –273°C. At this temperature, the molecules and the atoms of a substance have the least possible energy.
+A83) 1207
+
+------------------------------------------------------------
+

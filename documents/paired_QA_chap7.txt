@@ -1,0 +1,485 @@
+Q1) If each match box contains 50 matchsticks, the number of matchsticks required to fill n such boxes is (A) 50 + n (B) 50n (C) 50 ÷ n (D) 50 – n
+A1) B -> 50n
+
+------------------------------------------------------------
+
+Q2) Amulya is x years of age now. 5 years ago her age was (A) (5 – x) years (B) (5 + x) years (C) (x – 5) years (D) (5 ÷ x) years
+A2) C -> (x – 5) years (
+
+------------------------------------------------------------
+
+Q3) Which of the following represents 6 × x (A) 6x (B) 6 x (C) 6 + x (D) 6 – x
+A3) A -> 6x
+
+------------------------------------------------------------
+
+Q4) Which of the following is an equation? (A) x + 1 (B) x – 1 (C) x – 1 = 0 (D) x + 1 > 0
+A4) The number of girls enrolled this year was 10 less than 3 times the girls enrolled last year.
+
+------------------------------------------------------------
+
+Q5) If x takes the value 2, then the value of x + 10 is (A) 20 (B) 12 (C) 5 (D) 8 108 EXEMPLAR PROBLEMS UNIT-7
+A5) 8
+
+------------------------------------------------------------
+
+Q6) If the perimeter of a regular hexagon is x metres, then the length of each of its sides is (A) (x + 6) metres (B) (x ÷ 6) metres (C) (x – 6) metres (D) (6 ÷ x) metres
+A6) B -> (x ÷ 6) metres (
+
+------------------------------------------------------------
+
+Q7) Which of the following equations has x = 2 as a solution? (A) x + 2 = 5 (B) x – 2 = 0 (C) 2x + 1 = 0 (D) x + 3 = 6
+A7) B -> x – 2 = 0
+
+------------------------------------------------------------
+
+Q8) For any two integers x and y, which of the following suggests that operation of addition is commutative ? (A) x + y = y + x (B) x + y > x (C) x – y = y – x (D) x × y = y × x
+A8) A -> x + y = y + x
+
+------------------------------------------------------------
+
+Q9) Which of the following equations does not have a solution in integers? (A) x + 1 = 1 (B) x – 1 = 3 (C) 2x + 1 = 6 (D) 1 – x = 5
+A9) C -> 2x + 1 = 6
+
+------------------------------------------------------------
+
+Q10) In algebra, a × b means ab, but in arithmetic 3 × 5 is (A) 35 (B) 53 (C) 15 (D) 8
+A10) C -> 15
+
+------------------------------------------------------------
+
+Q11) In algebra, letters may stand for (A) known quantities (B) unknown quantities (C) fixed numbers (D) none of these
+A11) 4.2018 162  EXEMPLAR PROBLEMS ANSWERS
+
+------------------------------------------------------------
+
+Q12) “Variable” means that it (A) can take different values (B) has a fixed value (C) can take only 2 values (D) can take only three values
+A12) A -> can take different values
+
+------------------------------------------------------------
+
+Q13) 10 – x means (A) 10 is subtracted x times (B) x is subtracted 10 times (C) x is subtracted from 10 (D) 10 is subtracted from x
+A13) C -> x is subtracted from 10
+
+------------------------------------------------------------
+
+Q14) Savitri has a sum of Rs x. She spent Rs 1000 on grocery, Rs 500 on clothes and Rs 400 on education, and received Rs 200 as a gift. How much money (in Rs) is left with her? (A) x – 1700 (B) x – 1900 (C) x + 200 (D) x – 2100  
+A14) A -> x – 1700
+
+------------------------------------------------------------
+
+Q15) The perimeter of the triangle shown in Fig. 7.1 is x x y Fig. 7.1 (A) 2x + y (B) x + 2y (C) x + y (D) 2x – y
+A15) A -> 2x + y
+
+------------------------------------------------------------
+
+Q16) The area of a square having each side x is (A) x × x (B) 4x (C) x + x (D) 4 + x
+A16) A -> x × x
+
+------------------------------------------------------------
+
+Q17) The expression obtained when x is multipled by 2 and then subtracted from 3 is (A) 2x – 3 (B) 2x + 3 (C) 3 – 2x (D) 3x – 2
+A17) C -> 3 – 2x
+
+------------------------------------------------------------
+
+Q18) 2 q = 3 has a solution (A) 6 (B) 8 (C) 3 (D) 2
+A18) A -> 6
+
+------------------------------------------------------------
+
+Q19) x – 4 = – 2 has a solution (A) 6 (B) 2 (C) – 6 (D) – 2
+A19) B -> 2
+
+------------------------------------------------------------
+
+Q20) 4 2 = 2 denotes a (A) numerical equation (B) algebraic expression (C) equation with a variable (D) false statement
+A20) A -> numerical equation
+
+------------------------------------------------------------
+
+Q21) Kanta has p pencils in her box. She puts q more pencils in the box. The total number of pencils with her are (A) p + q (B) pq (C) p – q (D) p q
+A21) A -> p + q
+
+------------------------------------------------------------
+
+Q22) The equation 4x = 16 is satisfied by the following value of x (A) 4 (B) 2 (C) 12 (D) –12
+A22) A -> 4
+
+------------------------------------------------------------
+
+Q23) I think of a number and on adding 13 to it, I get 27. The equation for this is (A) x – 27 = 13 (B) x – 13 = 27 (C) x + 27 = 13 (D) x + 13 = 27 110 EXEMPLAR PROBLEMS UNIT-7 In question 24 to 40, fill in the blanks to make the statements true:
+A23) D -> x + 13 = 27 110 EXEMPLAR PROBLEMS UNIT-7 In question 24 to 40, fill in the blanks to make the statements true:
+
+------------------------------------------------------------
+
+Q24) The distance (in km) travelled in h hours at a constant speed of 40km per hour is __________.
+A24) 40h
+
+------------------------------------------------------------
+
+Q25) p kg of potatoes are bought for Rs 70. Cost of 1kg of potatoes (in Rs) is __________.
+A25) 70 p
+
+------------------------------------------------------------
+
+Q26) An auto rickshaw charges Rs 10 for the first kilometre then Rs 8 for each such subsequent kilometre. The total charge (in Rs) for d kilometres is __________.
+A26) No Answer Found
+
+------------------------------------------------------------
+
+Q27) If 7x + 4 = 25, then the value of x is __________.
+A27) 3
+
+------------------------------------------------------------
+
+Q28) The solution of the equation 3x + 7 = –20 is __________.
+A28) No Answer Found
+
+------------------------------------------------------------
+
+Q29) ‘x exceeds y by 7’ can be expressed as __________.
+A29) No Answer Found
+
+------------------------------------------------------------
+
+Q30) ‘8 more than three times the number x’ can be written as __________.
+A30) No Answer Found
+
+------------------------------------------------------------
+
+Q31) Number of pencils bought for Rs x at the rate of Rs 2 per pencil is __________.
+A31) 2 x
+
+------------------------------------------------------------
+
+Q32) The number of days in w weeks is __________.
+A32) 7w
+
+------------------------------------------------------------
+
+Q33) Annual salary at r rupees per month alongwith a festival bonus of Rs 2000 is __________.
+A33) No Answer Found
+
+------------------------------------------------------------
+
+Q34) The two digit number whose ten’s digit is ‘t’ and units’s digit is ‘u’ is __________.
+A34) No Answer Found
+
+------------------------------------------------------------
+
+Q35) The variable used in the equation 2p + 8 = 18 is __________.
+A35) p
+
+------------------------------------------------------------
+
+Q36) x metres = __________ centimetres
+A36) 100x
+
+------------------------------------------------------------
+
+Q37) p litres = __________ millilitres
+A37) 1000p
+
+------------------------------------------------------------
+
+Q38) r rupees = __________ paise
+A38) 100x
+
+------------------------------------------------------------
+
+Q39) If the present age of Ramandeep is n years, then her age after 7 years will be __________.
+A39) No Answer Found
+
+------------------------------------------------------------
+
+Q40) If I spend f rupees from 100 rupees, the money left with me is __________ rupees. ALGEBRA 111 MATHEMATICS In question 41 to 45, state whether the statements are true or false.
+A40) kg
+
+------------------------------------------------------------
+
+Q41) 0 is a solution of the equation x + 1 = 0
+A41) F
+
+------------------------------------------------------------
+
+Q42) The equations x + 1 = 0 and 2x + 2 = 0 have the same solution.
+A42) T
+
+------------------------------------------------------------
+
+Q43) If m is a whole number, then 2m denotes a multiple of 2.
+A43) T
+
+------------------------------------------------------------
+
+Q44) The additive inverse of an integer x is 2x.
+A44) F
+
+------------------------------------------------------------
+
+Q45) If x is a negative integer, – x is a positive integer.
+A45) T
+
+------------------------------------------------------------
+
+Q46) 2x – 5 > 11 is an equation.
+A46) F
+
+------------------------------------------------------------
+
+Q47) In an equation, the LHS is equal to the RHS.
+A47) T
+
+------------------------------------------------------------
+
+Q48) In the equation 7k – 7 = 7, the variable is 7.
+A48) F
+
+------------------------------------------------------------
+
+Q49) a = 3 is a solution of the equation 2a – 1 = 5
+A49) T
+
+------------------------------------------------------------
+
+Q50) The distance between New Delhi and Bhopal is not a variable.
+A50) T
+
+------------------------------------------------------------
+
+Q51) t minutes are equal to 60t seconds.
+A51) T
+
+------------------------------------------------------------
+
+Q52) x = 5 is the solution of the equation 3x + 2 = 20
+A52) F
+
+------------------------------------------------------------
+
+Q53) ‘One third of a number added to itself gives 8’, can be expressed as 8 3 x x + =
+A53) F
+
+------------------------------------------------------------
+
+Q54) The difference between the ages of two sisters Leela and Yamini is a variable.
+A54) F
+
+------------------------------------------------------------
+
+Q55) The number of lines that can be drawn through a point is a variable. In questions 56 to 74, choose a letter x, y, z, p etc...., wherever necessary, for the unknown (variable) and write the corresponding expressions:
+A55) F
+
+------------------------------------------------------------
+
+Q56) One more than twice the number.
+A56) No Answer Found
+
+------------------------------------------------------------
+
+Q57) 20oC less than the present temperature.
+A57) No Answer Found
+
+------------------------------------------------------------
+
+Q58) The successor of an integer.
+A58) No Answer Found
+
+------------------------------------------------------------
+
+Q59) The perimeter of an equilateral triangle, if side of the triangle is m.
+A59) 3m
+
+------------------------------------------------------------
+
+Q60) Area of the rectangle with length k units and breadth n units.
+A60) kn
+
+------------------------------------------------------------
+
+Q61) Omar helps his mother 1 hour more than his sister does. 112 EXEMPLAR PROBLEMS UNIT-7
+A61) No Answer Found
+
+------------------------------------------------------------
+
+Q62) Two consecutive odd integers.
+A62) No Answer Found
+
+------------------------------------------------------------
+
+Q63) Two consecutive even integers.
+A63) No Answer Found
+
+------------------------------------------------------------
+
+Q64) Multiple of 5.
+A64) 5n
+
+------------------------------------------------------------
+
+Q65) The denominator of a fraction is 1 more than its numerator.
+A65) No Answer Found
+
+------------------------------------------------------------
+
+Q66) The height of Mount Everest is 20 times the height of Empire State building.
+A66) 20y, where y is height of Empire State Building.
+
+------------------------------------------------------------
+
+Q67) If a note book costs Rs p and a pencil costs Rs 3, then the total cost (in Rs) of two note books and one pencil.
+A67) No Answer Found
+
+------------------------------------------------------------
+
+Q68) z is multiplied by –3 and the result is subtracted from 13.
+A68) No Answer Found
+
+------------------------------------------------------------
+
+Q69) p is divided by 11 and the result is added to 10.
+A69) No Answer Found
+
+------------------------------------------------------------
+
+Q70) x times of 3 is added to the smallest natural number.
+A70) No Answer Found
+
+------------------------------------------------------------
+
+Q71) 6 times q is subtracted from the smallest two digit number.
+A71) No Answer Found
+
+------------------------------------------------------------
+
+Q72) Write two equations for which 2 is the solution.
+A72) No Answer Found
+
+------------------------------------------------------------
+
+Q73) Write an equation for which 0 is a solution.
+A73) No Answer Found
+
+------------------------------------------------------------
+
+Q74) Write an equation whose solution is not a whole number. In questions 75 to 84, change the statements, converting expressions into statements in ordinary language:
+A74) No Answer Found
+
+------------------------------------------------------------
+
+Q75) A pencil costs Rs p and a pen costs Rs 5p.
+A75) The cost of pen is 5 times the cost of a pencil.
+
+------------------------------------------------------------
+
+Q76) Leela contributed Rs y towards the Prime Minister’s Relief Fund. Leela is now left with Rs (y + 10000).
+A76) No Answer Found
+
+------------------------------------------------------------
+
+Q77) Kartik is n years old. His father is 7n years old.
+A77) No Answer Found
+
+------------------------------------------------------------
+
+Q78) The maximum temperature on a day in Delhi was poC. The minimum temperature was (p – 10)oC.
+A78) No Answer Found
+
+------------------------------------------------------------
+
+Q79) John planted t plants last year. His friend Jay planted 2t + 10 plants that year.
+A79) Last year Jay planted 10 more plants than twice the number of plants planted by John.
+
+------------------------------------------------------------
+
+Q80) Sharad used to take p cups tea a day. After having some health problem, he takes p – 5 cups of tea a day.
+A80) Sharad reduced the consumption of tea per day by 5 cups after having some health problem.
+
+------------------------------------------------------------
+
+Q81) The number of students dropping out of school last year was m. Number of students dropping out of school this year is m – 30. ALGEBRA 113 MATHEMATICS
+A81) The number of students dropping out this year is 30 less than the number of students dropped last year.
+
+------------------------------------------------------------
+
+Q82) Price of petrol was Rs p per litre last month. Price of petrol now is Rs (p – 5) per litre.
+A82) The price of petrol per liter decreased this month by Rs 5 than its price last month.
+
+------------------------------------------------------------
+
+Q83) Khader’s monthly salary was Rs P in the year 2005. His salary in 2006 was Rs (P + 1000).
+A83) No Answer Found
+
+------------------------------------------------------------
+
+Q84) The number of girls enrolled in a school last year was g. The number of girls enrolled this year in the school is 3g – 10.
+A84) No Answer Found
+
+------------------------------------------------------------
+
+Q85) Translate each of the following statements into an equation, using x as the variable: (a) 13 subtracted from twice a number gives 3. (b) One fifth of a number is 5 less than that number. (c) Two-third of number is 12. (d) 9 added to twice a number gives 13. (e) 1 subtracted from one-third of a number gives 1.
+A85) No Answer Found
+
+------------------------------------------------------------
+
+Q86) Translate each of the following statements into an equation: (a) The perimeter (p) of an equilateral triangle is three times of its side (a). (b) The diameter (d) of a circle is twice its radius (r). (c) The selling price (s) of an item is equal to the sum of the cost price (c) of an item and the profit (p) earned. (d) Amount (a) is equal to the sum of principal (p) and interest (i).
+A86) No Answer Found
+
+------------------------------------------------------------
+
+Q87) Let Kanika’s present age be x years. Complete the following table, showing ages of her relatives: Situation (described in ordinary language) Expressions (i) Her brother is 2 years younger. ________________ (ii) Her father’s age exceeds her age by 35 years. ________________ (iii) Mother’s age is 3 years less than that of her father. ________________ (iv) Her grand father’s age is 8 times of her age. ________________ 114 EXEMPLAR PROBLEMS UNIT-7
+A87) No Answer Found
+
+------------------------------------------------------------
+
+Q88) If m is a whole number less than 5, complete the table and by inspection of the table, find the solution of the equation 2m – 5 = – 1 : m 2m –5
+A88) No Answer Found
+
+------------------------------------------------------------
+
+Q89) A class with p students has planned a picnic. Rs 50 per student is collected, out of which Rs 1800 is paid in advance for transport. How much money is left with them to spend on other items?
+A89) No Answer Found
+
+------------------------------------------------------------
+
+Q90) In a village, there are 8 water tanks to collect rain water. On a particular day, x litres of rain water is collected per tank. If 100 litres of water was already there in one of the tanks, what is the total amount of water in the tanks on that day?
+A90) No Answer Found
+
+------------------------------------------------------------
+
+Q91) What is the area of a square whose side is m cm?
+A91) m × m sq cm.
+
+------------------------------------------------------------
+
+Q92) Perimeter of a triangle is found by using the formula P = a + b + c, where a, b and c are the sides of the triangle. Write the rule that is expressed by this formula in words.
+A92) The perimeter of a triangle is the sum of all its sides.
+
+------------------------------------------------------------
+
+Q93) Perimeter of a rectangle is found by using the formula P = 2 ( l + w), where l and w are respectively the length and breadth of the rectangle. Write the rule that is expressed by this formula in words.
+A93) The perimeter of a rectangle is twice the sum of its length, breadth.
+
+------------------------------------------------------------
+
+Q94) On my last birthday, I weighed 40kg. If I put on m kg of weight after a year, what is my present weight?
+A94) No Answer Found
+
+------------------------------------------------------------
+
+Q95) Length and breadth of a bulletin board are r cm and t cm, respectively. (i) What will be the length (in cm) of the aluminium strip required to frame the board, if 10cm extra strip is required to fix it properly. (ii) If x nails are used to repair one board, how many nails will be required to repair 15 such boards? (iii) If 500sqcm extra cloth per board is required to cover the edges, what will be the total area of the cloth required to cover 8 such boards? (iv) What will be the expenditure for making 23 boards, if the carpenter charges Rs x per board.  
+A95) No Answer Found
+
+------------------------------------------------------------
+
+Q96) Sunita is half the age of her mother Geeta. Find their ages (i) after 4 years? (ii) before 3 years?
+A96) No Answer Found
+
+------------------------------------------------------------
+
+Q97) Match the items of Column I with that of Column II: Column I Column II (i) The number of corners of a quadrilateral (A) = (ii) The variable in the equation 2p + 3 = 5 (B) constant (iii) The solution of the equation x + 2 = 3 (C) +1 (iv) solution of the equation 2p + 3 = 5 (D) –1 (v) A sign used in an equation (E) p (F) x  Activity 1: Observe the following patterns and find a rule: (i) 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 3 4 5 6 1 2 3 4 Perimeter Number ofunitshapes Rule : Perimeter = Number of unit shapes + 2 = k + 2, where k is the number of unit shapes (triangles). 116 EXEMPLAR PROBLEMS UNIT-7 (ii) 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 4 1 2 Rule : (iii) 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 5 1 1 1 1 Rule : (iv) 1 1 1 1 1 1 5 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 Rule :
+A97) No Answer Found
+
+------------------------------------------------------------
+

@@ -1,0 +1,89 @@
+1) 7  ( A, M, U, V, W, Y, T
+2) A
+3) D
+4) C
+5) A
+6) B
+7) D
+8) B
+9) 3
+10) C
+11) 4.2018
+12) B
+13) A
+14) B
+15) B
+16) A
+17) D
+18) same
+19) one
+20) equal
+21) unequal
+22) Line segment, 5cm
+23) T
+24) l
+25) equal
+26) 5
+27) right, triangle
+28) 0, 8
+29) 3
+30) 7 (1, 2, 4, 5, 6, 7
+31) F
+32) 5 (B, C, D, E, K
+33) 4 (H, I, O, X
+34) 10 ( F, G, J, L, N, P, Q, R, S, Z
+35) perpendicular
+36) 6
+37) n
+38) one
+39) no
+40) one
+41) diagonals
+42) mid points
+43) T
+44) F
+45) T
+46) F
+47) T
+48) T
+49) T
+50) F
+51) T
+52) F
+53) T
+54) T
+55) F
+56) F
+57) T
+58) F
+59) F
+60) T
+61) F
+62) Yes, One line of symmetry.
+63) AC, BD
+64) H, I, O, X
+65) S
+66) S (Zero), Y (One), M (One), E (One), T (One), R (Zero
+67) 12 hours
+68) i) 2, (ii) 1, (iii) 0, (iv) 1, (v) 1 (vi) 0
+69) Yes
+70) a) Yes, (b)Yes,, (c)Yes,, (d)Yes
+71) 1 4 2  kg
+72) Yes, Yes, Yes
+73) Yes
+74) 1 : 2, 1 : 2
+75) 3 : 1
+76) a) 5 : 9, (b)3 : 10
+77) a)  5 : 8, (b)8 : 7, (c)13 :7
+78) 400km
+79) a) Rs 36000, (b)14 months.
+80) One
+81) One
+82) Yes
+83) Rs 1260
+84) 14810
+85) 1
+86) 3 cups
+87) 540
+88) 1 : 5
+89) 3 : 5

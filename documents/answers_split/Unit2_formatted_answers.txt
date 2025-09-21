@@ -1,0 +1,66 @@
+1) A
+2) D
+3) B
+4) B
+5) B
+6) B
+7) B
+8) D
+9) C
+10) B
+11) 4.2018 ANSWERS  153 MATHEMATICS
+12) D
+13) B
+14) C
+15) C
+16) B
+17) Reflex angle
+18) 9
+19) Parallel
+20) 0 and S, T and N, M, P, Q, R
+21) a) BD, (b)CD, (c)C, (d)D (e) 4
+22) a) Right, (b)acute, (c)obtuse
+25) Four
+26) Two, Four
+27) Two
+28) One
+29) Three
+30) Four
+31) Ray AB
+32) T
+33) F
+34) F
+35) T
+36) F
+37) T
+38) F
+39) F
+40) F
+41) F
+42) AB, AC, AD, AE, BC, BD, BE, CD, CE, DE
+43) AB, BC, CD, DE, EA
+44) X, Z, Y
+48) i) A, B, C, AB, BC, AC (ii) A, B, C, D, AB, BC, CD, DA (iii) A, B, C, D, E, AB, BC, CD, DE, EA (iv) A, B, C, D, E, F, AB, CD, EF
+49) ii)  O, OA and OB (iii)  D, DC and DB
+50) a)  No, (b)No
+51) Yes
+52) Yes
+55) b), (c
+56) a) (ii), (b)(ii) and (iii), (c)(iii), (d)(i
+57) Both figures have 3 line segments.  No. It is not a closed figure
+58) No
+60) a) Yes, (b)No, (c)No.
+61) a)  AC, (b)AE, (c)ED, (d)BE
+64) Two, AC and AD
+65) Two
+66) One
+67) Three A, B, C
+68) Three, AB, BC, AC
+69) Four, A, B, C, D
+70) Six, AB, AC, AD, BC, BD, CD
+71) Five  A, B, C, D, E
+72) Ten, AB, AD, AE, AC, BD, BE, BC, DE, DC, EC
+73) a) CP and AB, (b)OA, OB, OC, OP, (c)CP, (d)O A B P C (e) O A B P C
+76) a) Vertices   A, B, C, D, E, F, (b)Edges  AB, AC, BC, BD, DF, FC, EF, ED, AE, (c)Faces   ABC, DEF, AEFC, AEDB, BDFC
+77) No edges, No faces and No vertices.
+78) E D C A B AC, AD, BE, BD, CE

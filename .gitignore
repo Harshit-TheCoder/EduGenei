@@ -8,7 +8,7 @@ build/
 
 # Virtual Environment
 venv/
-documents/
+# documents/
 # Environment Variables
 .env
 
