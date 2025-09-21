@@ -1,0 +1,464 @@
+Questions extracted: 78
+Answers parsed:      191
+
+--- Cleaned Q/A Preview ---
+
+Q1: Number of lines passing through five points such that no three of them are collinear is (A) 10 (B) 5 (C) 20 (D) 8 Fig. 2.3 Fig. 2.4  
+   A) 10
+   B) 5
+   C) 20
+   D) 8 Fig. 2.3 Fig. 2.4  
+A1: B
+----------------------------------------------------------------------
+
+Q2: The number of diagonals in a septagon is (A) 21 (B) 42 (C) 7 (D) 14
+   A) 21
+   B) 42
+   C) 7
+   D) 14
+A2: A
+----------------------------------------------------------------------
+
+Q3: Number of line segments in Fig. 2.5 is (A) 5 (B) 10 (C) 15 (D) 20 Fig. 2.5
+   A) 5
+   B) 10
+   C) 15
+   D) 20 Fig. 2.5
+A3: D
+----------------------------------------------------------------------
+
+Q4: Measures of the two angles between hour and minute hands of a clock at 9 O’ clock are (A) 60°, 300° (B) 270°, 90° (C) 75°, 285° (D) 30°, 330°
+   A) 60°, 300°
+   B) 270°, 90°
+   C) 75°, 285°
+   D) 30°, 330°
+A4: C
+----------------------------------------------------------------------
+
+Q5: If a bicycle wheel has 48 spokes, then the angle between a pair of two consecutive spokes is (A) 1 5 2       (B) 1 7 2       (C) 2 11       (D) 2 15      
+   A) 1 5 2      
+   B) 1 7 2      
+   C) 2 11      
+   D) 2 15      
+A5: A
+----------------------------------------------------------------------
+
+Q6: In Fig. 2.6, ∠XYZ cannot be written as (A) ∠Y (B) ∠ZXY (C) ∠ZYX (D) ∠XYP
+   A) ∠Y
+   B) ∠ZXY
+   C) ∠ZYX
+   D) ∠XYP
+A6: B
+----------------------------------------------------------------------
+
+Q7: In Fig 2.7, if point A is shifted to point B along the ray PX such that PB = 2PA, then the measure of ∠BPY is (A) greater than 45° (B) 45° (C) less than 45° (D) 90°
+   A) greater than 45°
+   B) 45°
+   C) less than 45°
+   D) 90°
+A7: D
+----------------------------------------------------------------------
+
+Q8: The number of angles in Fig. 2.8 is (A) 3 (B) 4 (C) 5 (D) 6 Fig. 2.8 Fig. 2.6 Fig. 2.7 P 45° Y X (B) A 40° 20° 30°  
+   A) 3
+   B) A 40° 20° 30°  
+   C) 5
+   D) 6 Fig. 2.8 Fig. 2.6 Fig. 2.7 P 45° Y X
+A8: B
+----------------------------------------------------------------------
+
+Q9: The number of obtuse angles in Fig. 2.9 is (A) 2 (B) 3 (C) 4 (D) 5
+   A) 2
+   B) 3
+   C) 4
+   D) 5
+A9: B
+----------------------------------------------------------------------
+
+Q10: The number of triangles in Fig. 2.10 is (A) 10 (B) 12 (C) 13 (D) 14
+   A) 10
+   B) 12
+   C) 13
+   D) 14
+A10: C
+----------------------------------------------------------------------
+
+Q11: If the sum of two angles is greater than 180°, then which of the following is not possible for the two angles? (A) One obtuse angle and one acute angle (B) One reflex angle and one acute angle (C) Two obtuse angles (D) Two right angles.
+   A) One obtuse angle and one acute angle
+   B) One reflex angle and one acute angle
+   C) Two obtuse angles
+   D) Two right angles.
+A11: 4.2018  166  EXEMPLAR PROBLEMS ANSWERS Notes
+----------------------------------------------------------------------
+
+Q12: If the sum of two angles is equal to an obtuse angle, then which of the following is not possible? (A) One obtuse angle and one acute angle. (B) One right angle and one acute angle. (C) Two acute angles. (D) Two right angles.
+   A) One obtuse angle and one acute angle.
+   B) One right angle and one acute angle.
+   C) Two acute angles.
+   D) Two right angles.
+A12: B
+----------------------------------------------------------------------
+
+Q13: A polygon has prime number of sides. Its number of sides is equal to the sum of the two least consecutive primes. The number of diagonals of the polygon is (A) 4 (B) 5 (C) 7 (D) 10 Fig. 2.9 Fig. 2.10 20° 45° 65° 30°  
+   A) 4
+   B) 5
+   C) 7
+   D) 10 Fig. 2.9 Fig. 2.10 20° 45° 65° 30°  
+A13: A
+----------------------------------------------------------------------
+
+Q14: In Fig. 2.11, AB = BC and AD = BD = DC. The number of isoscles triangles in the figure is (A) 1 (B) 2 (C) 3 (D) 4
+   A) 1
+   B) 2
+   C) 3
+   D) 4
+A14: B
+----------------------------------------------------------------------
+
+Q15: In Fig. 2.12, ∠BAC = 90° and AD ⊥ BC. The number of right triangles in the figure is (A) 1 (B) 2 (C) 3 (D) 4
+   A) 1
+   B) 2
+   C) 3
+   D) 4
+A15: B
+----------------------------------------------------------------------
+
+Q16: In Fig. 2.13, PQ ⊥ RQ, PQ = 5 cm and QR = 5 cm. Then ∆ PQR is (A) a right triangle but not isosceles (B) an isosceles right triangle (C) isosceles but not a right triangle (D) neither isosceles nor right triangle In questions 17 to 31, fill in the blanks to make the statements true:
+   A) a right triangle but not isosceles
+   B) an isosceles right triangle
+   C) isosceles but not a right triangle
+   D) neither isosceles nor right triangle In questions 17 to 31, fill in the blanks to make the statements true:
+A16: A
+----------------------------------------------------------------------
+
+Q17: An angle greater than 180° and less than a complete angle is called _______.
+   (no A/B/C/D options detected)
+A17: D
+----------------------------------------------------------------------
+
+Q18: The number of diagonals in a hexagon is ________.
+   (no A/B/C/D options detected)
+A18: same
+----------------------------------------------------------------------
+
+Q19: A pair of opposite sides of a trapezium are ________.
+   (no A/B/C/D options detected)
+A19: one
+----------------------------------------------------------------------
+
+Q20: In Fig. 2.14, points lying in the interior of the triangle PQR are ______, that in the exterior are ______ and that on the triangle itself are ______. Fig. 2.11 Fig. 2.12 Fig. 2.14 (B) A (C) D (A) B (D) C (A) B (D) C P Q R 5 5 Fig. 2.13 P N T Q R M S O  
+   A) B
+   B) A
+   C) D
+   D) C P Q R 5 5 Fig. 2.13 P N T Q R M S O  
+A20: equal
+----------------------------------------------------------------------
+
+Q21: In Fig. 2.15, points A, B, C, D and E are collinear such that AB = BC = CD = DE. Then (a) AD = AB + ______ (b) AD = AC + ______ (c) mid point of AE is ______ (d) mid point of CE is ______ (e) AE = ______ × AB.
+   (no A/B/C/D options detected)
+A21: unequal
+----------------------------------------------------------------------
+
+Q22: In Fig. 2.16, (a) AOD ∠ is a/an ______ angle (b) COA ∠ is a/an ______ angle (c) AOE ∠ is a/an ______ angle
+   (no A/B/C/D options detected)
+A22: Line segment, 5cm
+----------------------------------------------------------------------
+
+Q23: The number of triangles in Fig. 2.17 is ______. Their names are ______________________.
+   (no A/B/C/D options detected)
+A23: T
+----------------------------------------------------------------------
+
+Q24: Number of angles less than 180° in Fig. 2.17 is ______and their names are ______.
+   (no A/B/C/D options detected)
+A24: l
+----------------------------------------------------------------------
+
+Q25: The number of straight angles in Fig. 2.17 is ______.
+   (no A/B/C/D options detected)
+A25: equal
+----------------------------------------------------------------------
+
+Q26: The number of right angles in a straight angle is ______ and that in a complete angle is ______.
+   (no A/B/C/D options detected)
+A26: 5
+----------------------------------------------------------------------
+
+Q27: The number of common points in the two angles marked in Fig. 2.18 is ______. Fig. 2.15 Fig. 2.16 Fig. 2.17 (D) A F (C) B E Q P Fig. 2.18  
+   C) B E Q P Fig. 2.18  
+   D) A F
+A27: right, triangle
+----------------------------------------------------------------------
+
+Q28: The number of common points in the two angles marked in Fig. 2.19 is ______. (B) C (D) E (A) Fig. 2.19
+   A) Fig. 2.19
+   B) C
+   D) E
+A28: 0, 8
+----------------------------------------------------------------------
+
+Q29: The number of common points in the two angles marked in Fig. 2.20 ______ . (A) B R P E Q (D) C F Fig. 2.20
+   A) B R P E Q
+   D) C F Fig. 2.20
+A29: 3
+----------------------------------------------------------------------
+
+Q30: The number of common points in the two angles marked in Fig. 2.21 is ______. Q (B) E (D) A G P F (C) R Fig. 2.21  
+   B) E
+   C) R Fig. 2.21  
+   D) A G P F
+A30: T
+----------------------------------------------------------------------
+
+Q31: The common part between the two angles BAC and DAB in Fig. 2.22 is ______. (D) C (B) A Fig. 2.22 State whether the statements given in questions 32 to 41 are true (T) or false (F):
+   D) C
+A31: F
+----------------------------------------------------------------------
+
+Q32: A horizontal line and a vertical line always intersect at right angles.
+   (no A/B/C/D options detected)
+A32: T
+----------------------------------------------------------------------
+
+Q33: If the arms of an angle on the paper are increased, the angle increases.
+   (no A/B/C/D options detected)
+A33: F
+----------------------------------------------------------------------
+
+Q34: If the arms of an angle on the paper are decreased, the angle decreases.
+   (no A/B/C/D options detected)
+A34: F
+----------------------------------------------------------------------
+
+Q35: If line PQ || line m, then line segment PQ || m
+   (no A/B/C/D options detected)
+A35: perpendicular
+----------------------------------------------------------------------
+
+Q36: Two parallel lines meet each other at some point.
+   (no A/B/C/D options detected)
+A36: 6
+----------------------------------------------------------------------
+
+Q37: Measures of ∠ABC and ∠CBA in Fig. 2.23 are the same. (A) C (B) Fig. 2.23
+   A) C
+   B) Fig. 2.23
+A37: n
+----------------------------------------------------------------------
+
+Q38: Two line segments may intersect at two points.
+   (no A/B/C/D options detected)
+A38: one
+----------------------------------------------------------------------
+
+Q39: Many lines can pass through two given points.
+   (no A/B/C/D options detected)
+A39: no
+----------------------------------------------------------------------
+
+Q40: Only one line can pass through a given point.
+   (no A/B/C/D options detected)
+A40: one
+----------------------------------------------------------------------
+
+Q41: Two angles can have exactly five points in common.
+   (no A/B/C/D options detected)
+A41: diagonals
+----------------------------------------------------------------------
+
+Q42: Name all the line segments in Fig. 2.24. Fig. 2.24  
+   (no A/B/C/D options detected)
+A42: mid points
+----------------------------------------------------------------------
+
+Q43: Name the line segments shown in Fig. 2.25. Fig. 2.25
+   (no A/B/C/D options detected)
+A43: T
+----------------------------------------------------------------------
+
+Q44: State the mid points of all the sides of Fig. 2.26. (C) B (A) Y Z X Fig. 2.26
+   A) Y Z X Fig. 2.26
+   C) B
+A44: F
+----------------------------------------------------------------------
+
+Q45: Name the vertices and the line segments in Fig. 2.27. Fig. 2.27
+   (no A/B/C/D options detected)
+A45: T
+----------------------------------------------------------------------
+
+Q46: Write down fifteen angles (less than 180° ) involved in Fig. 2.28. (A) B (D) E F (C) Fig. 2.28  
+   A) B
+   C) Fig. 2.28  
+   D) E F
+A46: F
+----------------------------------------------------------------------
+
+Q47: Name the following angles of Fig. 2.29, using three letters: (a) ∠1 (b) ∠2 (c) ∠3 (d) ∠1 + ∠2 (e) ∠2 + ∠3 (f) ∠1 + ∠2 + ∠3 (g) ∠CBA – ∠1
+   (no A/B/C/D options detected)
+A47: T
+----------------------------------------------------------------------
+
+Q48: Name the points and then the line segments in each of the following figures (Fig. 2.30): (i) (ii) (iii) (iv) Fig. 2.30
+   (no A/B/C/D options detected)
+A48: T
+----------------------------------------------------------------------
+
+Q49: Which points in Fig. 2.31, appear to be mid-points of the line segments? When you locate a mid-point, name the two equal line segments formed by it. (i) (ii) (iii) Fig. 2.31
+   (no A/B/C/D options detected)
+A49: T
+----------------------------------------------------------------------
+
+Q50: Is it possible for the same (a) line segment to have two different lengths? (b) angle to have two different measures? Fig. 2.29 (B) D (C) 3 2 1 (A) B E (D) C (B) O (A)  
+   A)  
+   B) O
+   C) 3 2 1
+   D) C
+A50: F
+----------------------------------------------------------------------
+
+Q51: Will the measure of ∠ABC and of ∠CBD make measure of ∠ABD in Fig. 2.32? Fig. 2.32
+   (no A/B/C/D options detected)
+A51: T
+----------------------------------------------------------------------
+
+Q52: Will the lengths of line segment AB and line segment BC make the length of line segment AC in Fig. 2.33? Fig. 2.33
+   (no A/B/C/D options detected)
+A52: F
+----------------------------------------------------------------------
+
+Q53: Draw two acute angles and one obtuse angle without using a protractor. Estimate the measures of the angles. Measure them with the help of a protractor and see how much accurate is your estimate.
+   (no A/B/C/D options detected)
+A53: T
+----------------------------------------------------------------------
+
+Q54: Look at Fig. 2.34. Mark a point (a) A which is in the interior of both ∠1 and ∠2. (b) B which is in the interior of only ∠1. (c) Point C in the interior of ∠1. Now, state whether points B and C lie in the interior of ∠2 also.
+   (no A/B/C/D options detected)
+A54: T
+----------------------------------------------------------------------
+
+Q55: Find out the incorrect statement, if any, in the following: An angle is formed when we have (a) two rays with a common end-point (b) two line segments with a common end-point (c) a ray and a line segment with a common end-point
+   (no A/B/C/D options detected)
+A55: F
+----------------------------------------------------------------------
+
+Q56: In which of the following figures (Fig. 2.35), (a) perpendicular bisector is shown? (A) C (D) B Fig. 2.34   (b) bisector is shown? (c) only bisector is shown? (d) only perpendicular is shown? (i) (ii) (iii) Fig. 2.35
+   A) C
+A56: F
+----------------------------------------------------------------------
+
+Q57: What is common in the following figures (i) and (ii) (Fig. 2.36.)? (i) (ii) Fig. 2.36 Is Fig. 2.36 (i) that of triangle? if not, why?
+   (no A/B/C/D options detected)
+A57: T
+----------------------------------------------------------------------
+
+Q58: If two rays intersect, will their point of intersection be the vertex of an angle of which the rays are the two sides?
+   (no A/B/C/D options detected)
+A58: F
+----------------------------------------------------------------------
+
+Q59: In Fig. 2.37, (a) name any four angles that appear to be acute angles. (b) name any two angles that appear to be obtuse angles.
+   (no A/B/C/D options detected)
+A59: F
+----------------------------------------------------------------------
+
+Q60: In Fig. 2.38, (a) is AC + CB = AB? (b) is AB + AC = CB? (c) is AB + BC = CA? (B) C (A) D E Fig. 2.37 (C) B (A) Fig. 2.38  
+   A) Fig. 2.38  
+   B) C
+   C) B
+A60: T
+----------------------------------------------------------------------
+
+Q61: In Fig. 2.39, (a) What is AE + EC? (b) What is AC – EC? (c) What is BD – BE? (d) What is BD – DE?
+   (no A/B/C/D options detected)
+A61: F
+----------------------------------------------------------------------
+
+Q62: Using the information given, name the right angles in each part of Fig. 2.40: (a) BA BD ⊥ (b) RT ST ⊥ (c) AC BD ⊥ (d) RS RW ⊥ (e) AC BD ⊥ (f) AE CE ⊥ (g) AC CD ⊥ (C) A (D) B (h) OP AB ⊥ Fig. 2.40 Fig. 2.39 (A) B (C) E (D)  
+   A) B
+   C) E
+   D)  
+A62: Yes, One line of symmetry.
+----------------------------------------------------------------------
+
+Q63: What conclusion can be drawn from each part of Fig. 2.41, if (a) DB is the bisector of ∠ADC? (b) BD bisects ∠ABC? (c) DC is the bisector of ∠ADB, CA ⊥ DA and CB ⊥ DB? Fig. 2.41
+   (no A/B/C/D options detected)
+A63: AC, BD
+----------------------------------------------------------------------
+
+Q64: An angle is said to be trisected, if it is divided into three equal parts. If in Fig. 2.42, ∠BAC = ∠CAD = ∠DAE, how many trisectors are there for ∠BAE ?
+   (no A/B/C/D options detected)
+A64: H, I, O, X
+----------------------------------------------------------------------
+
+Q65: How many points are marked in Fig. 2.43? Fig. 2.43
+   (no A/B/C/D options detected)
+A65: S
+----------------------------------------------------------------------
+
+Q66: How many line segments are there in Fig. 2.43?
+   (no A/B/C/D options detected)
+A66: 20y, where y is height of Empire State Building.
+----------------------------------------------------------------------
+
+Q67: In Fig. 2.44, how many points are marked? Name them.
+   (no A/B/C/D options detected)
+A67: 12 hours
+----------------------------------------------------------------------
+
+Q68: How many line segments are there in Fig. 2.44? Name them. Fig. 2.44 Fig. 2.42  
+   (no A/B/C/D options detected)
+A68: Yes
+----------------------------------------------------------------------
+
+Q69: In Fig. 2.45 how many points are marked? Name them.
+   (no A/B/C/D options detected)
+A69: Yes
+----------------------------------------------------------------------
+
+Q70: In Fig. 2.45 how many line segments are there? Name them. Fig. 2.45
+   (no A/B/C/D options detected)
+A70: 54kg and 30kg
+----------------------------------------------------------------------
+
+Q71: In Fig. 2.46, how many points are marked? Name them.
+   (no A/B/C/D options detected)
+A71: 1 4 2  kg
+----------------------------------------------------------------------
+
+Q72: In Fig. 2.46 how many line segments are there? Name them. Fig. 2.46
+   (no A/B/C/D options detected)
+A72: Yes, Yes, Yes
+----------------------------------------------------------------------
+
+Q73: In Fig. 2.47, O is the centre of the circle. (a) Name all chords of the circle. (b) Name all radii of the circle. (c) Name a chord, which is not the diameter of the circle. (d) Shade sectors OAC and OPB. (e) Shade the smaller segment of the circle formed by CP.
+   (no A/B/C/D options detected)
+A73: Yes
+----------------------------------------------------------------------
+
+Q74: Can we have two acute angles whose sum is (a) an acute angle? Why or why not? (b) a right angle? Why or why not? (c) an obtuse angle? Why or why not? (d) a straight angle? Why or why not? (e) a reflex angle? Why or why not?
+   (no A/B/C/D options detected)
+A74: 1 6
+----------------------------------------------------------------------
+
+Q75: Can we have two obtuse angles whose sum is (a) a reflex angle? Why or why not? (b) a complete angle? Why or why not?
+   (no A/B/C/D options detected)
+A75: The cost of pen is 5 times the cost of a pencil.
+----------------------------------------------------------------------
+
+Q76: Write the name of (a) vertices (b) edges, and (c) faces of the prism shown in Fig. 2.48. Fig. 2.47 Fig. 2.48  
+   (no A/B/C/D options detected)
+A76: 0.8531
+----------------------------------------------------------------------
+
+Q77: How many edges, faces and vertices are there in a sphere?
+   (no A/B/C/D options detected)
+A77: 0.2345
+----------------------------------------------------------------------
+
+Q78: Draw all the diagonals of a pentagon ABCDE and name them.  Activity 1: Observe questions 65 to 72. Can you find out the number of line segments, when the number of points marked on line segment is 7?, 9?, 10?. Activity 2: Copy the equilateral ABC ∆ shown in Fig. 2.49 on your notebook. (a) Take a point P as shown in the figure. (b) Draw PD BC ⊥ , PE CA ⊥ andPF AB ⊥ (c) Also, drawAK BC ⊥ F E K D P (C) B (A) Fig. 2.49 Now, draw a line l, measure PD using a divider and ruler and mark it on line l as shown Fig. 2. 50. Fig. 2.50 Again measure PE with divider and mark it on the line l as DE (say). Again measure PF with divider and mark it on line l next to E as EF.   Now check whether the length of AK and the length (PD + DE + EF) are the same! Activity 3: Copy the isosceles triangle ABC shown in Fig. 2.51 on your notebook. Take a point E on BC and draw EF⊥CA and EG ⊥AB. Measure EF and EG and add them. Draw AD BC ⊥ . Check whether the sum of EF and EG is equal to AD with the help of ruler or with the help of divider. G D E (C) B (A) F Fig. 2.51 GEOMETRY 39 MATHEMATICS Rough Work 40 EXEMPLAR PROBLEMS UNIT-2 Rough Work
+   A) F Fig. 2.51 GEOMETRY 39 MATHEMATICS Rough Work 40 EXEMPLAR PROBLEMS UNIT-2 Rough Work
+   C) B
+A78: 400km
+----------------------------------------------------------------------
+

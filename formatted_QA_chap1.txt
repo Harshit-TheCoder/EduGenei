@@ -1,0 +1,618 @@
+Questions extracted: 200
+Answers parsed:      191
+
+--- Cleaned Q/A Preview ---
+
+Q1: The product of the place values of two 2’s in 428721 is (A) 4 (B) 40000 (C) 400000 (D) 40000000
+   A) 4
+   B) 40000
+   C) 400000
+   D) 40000000
+A1: B
+----------------------------------------------------------------------
+
+Q2: 3 × 10000 + 7 × 1000 + 9 × 100 + 0 ×10 + 4 is the same as (A) 3794 (B) 37940 (C) 37904 (D) 379409 450 300 150 150 × × 6 EXEMPLAR PROBLEMS UNIT-1
+   A) 3794
+   B) 37940
+   C) 37904
+   D) 379409 450 300 150 150 × × 6 EXEMPLAR PROBLEMS UNIT-1
+A2: A
+----------------------------------------------------------------------
+
+Q3: If 1 is added to the greatest 7- digit number, it will be equal to (A) 10 thousand (B) 1 lakh (C) 10 lakh (D) 1 crore
+   A) 10 thousand
+   B) 1 lakh
+   C) 10 lakh
+   D) 1 crore
+A3: D
+----------------------------------------------------------------------
+
+Q4: The expanded form of the number 9578 is (A) 9 × 10000 + 5 × 1000 + 7 × 10 + 8 × 1 (B) 9 × 1000 + 5 × 100 + 7 × 10 + 8 × 1 (C) 9 × 1000 + 57 × 10 + 8 × 1 (D) 9 × 100 + 5 × 100 + 7 × 10 + 8 × 1
+   A) 9 × 10000 + 5 × 1000 + 7 × 10 + 8 × 1
+   B) 9 × 1000 + 5 × 100 + 7 × 10 + 8 × 1
+   C) 9 × 1000 + 57 × 10 + 8 × 1
+   D) 9 × 100 + 5 × 100 + 7 × 10 + 8 × 1
+A4: C
+----------------------------------------------------------------------
+
+Q5: When rounded off to nearest thousands, the number 85642 is (A) 85600 (B) 85700 (C) 85000 (D) 86000
+   A) 85600
+   B) 85700
+   C) 85000
+   D) 86000
+A5: A
+----------------------------------------------------------------------
+
+Q6: The largest 4-digit number, using any one digit twice, from digits 5, 9, 2 and 6 is (A) 9652 (B) 9562 (C) 9659 (D) 9965
+   A) 9652
+   B) 9562
+   C) 9659
+   D) 9965
+A6: B
+----------------------------------------------------------------------
+
+Q7: In Indian System of Numeration, the number 58695376 is written as (A) 58,69, 53, 76 (B) 58,695,376 (C) 5,86,95,376 (D) 586,95,376
+   A) 58,69, 53, 76
+   B) 58,695,376
+   C) 5,86,95,376
+   D) 586,95,376
+A7: D
+----------------------------------------------------------------------
+
+Q8: One million is equal to (A) 1 lakh (B) 10 lakh (C) 1 crore (D) 10 crore
+   A) 1 lakh
+   B) 10 lakh
+   C) 1 crore
+   D) 10 crore
+A8: B
+----------------------------------------------------------------------
+
+Q9: The greatest number which on rounding off to nearest thousands gives 5000, is (A) 5001 (B) 5559 (C) 5999 (D) 5499
+   A) 5001
+   B) 5559
+   C) 5999
+   D) 5499
+A9: B
+----------------------------------------------------------------------
+
+Q10: Keeping the place of 6 in the number 6350947 same, the smallest number obtained by rearranging other digits is (A) 6975430 (B) 6043579 (C) 6034579 (D) 6034759
+   A) 6975430
+   B) 6043579
+   C) 6034579
+   D) 6034759
+A10: C
+----------------------------------------------------------------------
+
+Q11: Which of the following numbers in Roman numerals is incorrect? (A) LXXX (B) LXX (C) LX (D) LLX
+   A) LXXX
+   B) LXX
+   C) LX
+   D) LLX
+A11: 4.2018  166  EXEMPLAR PROBLEMS ANSWERS Notes
+----------------------------------------------------------------------
+
+Q12: The largest 5-digit number having three different digits is (A) 98978 (B) 99897 (C) 99987 (D) 98799 NUMBER SYSTEM 7 MATHEMATICS
+   A) 98978
+   B) 99897
+   C) 99987
+   D) 98799 NUMBER SYSTEM 7 MATHEMATICS
+A12: B
+----------------------------------------------------------------------
+
+Q13: The smallest 4-digit number having three different digits is (A) 1102 (B) 1012 (C) 1020 (D) 1002
+   A) 1102
+   B) 1012
+   C) 1020
+   D) 1002
+A13: A
+----------------------------------------------------------------------
+
+Q14: Number of whole numbers between 38 and 68 is (A) 31 (B) 30 (C) 29 (D) 28
+   A) 31
+   B) 30
+   C) 29
+   D) 28
+A14: B
+----------------------------------------------------------------------
+
+Q15: The product of successor and predecessor of 999 is (A) 999000 (B) 998000 (C) 989000 (D) 1998
+   A) 999000
+   B) 998000
+   C) 989000
+   D) 1998
+A15: B
+----------------------------------------------------------------------
+
+Q16: The product of a non-zero whole number and its successor is always (A) an even number (B) an odd number (C) a prime number (D) divisible by 3
+   A) an even number
+   B) an odd number
+   C) a prime number
+   D) divisible by 3
+A16: A
+----------------------------------------------------------------------
+
+Q17: A whole number is added to 25 and the same number is subtracted from 25. The sum of the resulting numbers is (A) 0 (B) 25 (C) 50 (D) 75
+   A) 0
+   B) 25
+   C) 50
+   D) 75
+A17: D
+----------------------------------------------------------------------
+
+Q18: Which of the following is not true? (A) (7 + 8) + 9 = 7 + (8 + 9) (B) (7 × 8) × 9 = 7 × (8 × 9) (C) 7 + 8 × 9 = (7 + 8) × (7 + 9) (D) 7 × (8 + 9) = (7 × 8) + (7 × 9)
+   A) (7 + 8) + 9 = 7 + (8 + 9) (
+   B) (7 × 8) × 9 = 7 × (8 × 9) (
+   C) 7 + 8 × 9 = (7 + 8) × (7 + 9) (
+   D) 7 × (8 + 9) = (7 × 8) + (7 × 9)
+A18: same
+----------------------------------------------------------------------
+
+Q19: By using dot (.) patterns, which of the following numbers can be arranged in all the three ways namely a line, a triangle and a rectangle? (A) 9 (B) 10 (C) 11 (D) 12
+   A) 9
+   B) 10
+   C) 11
+   D) 12
+A19: one
+----------------------------------------------------------------------
+
+Q20: Which of the following statements is not true? (A) Both addition and multiplication are associative for whole numbers. (B) Zero is the identity for muliplication of whole numbers. (C) Addition and multiplication both are commutative for whole numbers. (D) Multiplication is distributive over addition for whole numbers. 8 EXEMPLAR PROBLEMS UNIT-1
+   A) Both addition and multiplication are associative for whole numbers.
+   B) Zero is the identity for muliplication of whole numbers.
+   C) Addition and multiplication both are commutative for whole numbers.
+   D) Multiplication is distributive over addition for whole numbers. 8 EXEMPLAR PROBLEMS UNIT-1
+A20: equal
+----------------------------------------------------------------------
+
+Q21: Which of the following statements is not true? (A) 0 + 0 = 0 (B) 0 – 0 = 0 (C) 0 × 0 = 0 (D) 0 ÷ 0 = 0
+   A) 0 + 0 = 0
+   B) 0 – 0 = 0
+   C) 0 × 0 = 0
+   D) 0 ÷ 0 = 0
+A21: unequal
+----------------------------------------------------------------------
+
+Q22: The predecessor of 1 lakh is (A) 99000 (B) 99999 (C) 999999 (D) 100001
+   A) 99000
+   B) 99999
+   C) 999999
+   D) 100001
+A22: Line segment, 5cm
+----------------------------------------------------------------------
+
+Q23: The successor of 1 million is (A) 2 millions (B) 1000001 (C) 100001 (D) 10001
+   A) 2 millions
+   B) 1000001
+   C) 100001
+   D) 10001
+A23: T
+----------------------------------------------------------------------
+
+Q24: Number of even numbers between 58 and 80 is (A) 10 (B) 11 (C) 12 (D) 13
+   A) 10
+   B) 11
+   C) 12
+   D) 13
+A24: l
+----------------------------------------------------------------------
+
+Q25: Sum of the number of primes between 16 to 80 and 90 to 100 is (A) 20 (B) 18 (C) 17 (D) 16
+   A) 20
+   B) 18
+   C) 17
+   D) 16
+A25: equal
+----------------------------------------------------------------------
+
+Q26: Which of the following statements is not true? (A) The HCF of two distinct prime numbers is 1 (B) The HCF of two co prime numbers is 1 (C) The HCF of two consecutive even numbers is 2 (D) The HCF of an even and an odd number is even.
+   A) The HCF of two distinct prime numbers is 1
+   B) The HCF of two co prime numbers is 1
+   C) The HCF of two consecutive even numbers is 2
+   D) The HCF of an even and an odd number is even.
+A26: 5
+----------------------------------------------------------------------
+
+Q27: The number of distinct prime factors of the largest 4-digit number is (A) 2 (B) 3 (C) 5 (D) 11
+   A) 2
+   B) 3
+   C) 5
+   D) 11
+A27: right, triangle
+----------------------------------------------------------------------
+
+Q28: The number of distinct prime factors of the smallest 5-digit number is (A) 2 (B) 4 (C) 6 (D) 8
+   A) 2
+   B) 4
+   C) 6
+   D) 8
+A28: 0, 8
+----------------------------------------------------------------------
+
+Q29: If the number 7254*98 is divisible by 22, the digit at * is (A) 1 (B) 2 (C) 6 (D) 0
+   A) 1
+   B) 2
+   C) 6
+   D) 0
+A29: 3
+----------------------------------------------------------------------
+
+Q30: The largest number which always divides the sum of any pair of consecutive odd numbers is (A) 2 (B) 4 (C) 6 (D) 8
+   A) 2
+   B) 4
+   C) 6
+   D) 8
+A30: T
+----------------------------------------------------------------------
+
+Q31: A number is divisible by 5 and 6. It may not be divisible by (A) 10 (B) 15 (C) 30 (D) 60 NUMBER SYSTEM 9 MATHEMATICS
+   A) 10
+   B) 15
+   C) 30
+   D) 60 NUMBER SYSTEM 9 MATHEMATICS
+A31: F
+----------------------------------------------------------------------
+
+Q32: The sum of the prime factors of 1729 is (A) 13 (B) 19 (C) 32 (D) 39
+   A) 13
+   B) 19
+   C) 32
+   D) 39
+A32: T
+----------------------------------------------------------------------
+
+Q33: The greatest number which always divides the product of the predecessor and successor of an odd natural number other than 1, is (A) 6 (B) 4 (C) 16 (D) 8
+   A) 6
+   B) 4
+   C) 16
+   D) 8
+A33: F
+----------------------------------------------------------------------
+
+Q34: The number of common prime factors of 75, 60, 105 is (A) 2 (B) 3 (C) 4 (D) 5
+   A) 2
+   B) 3
+   C) 4
+   D) 5
+A34: F
+----------------------------------------------------------------------
+
+Q35: Which of the following pairs is not coprime? (A) 8, 10 (B) 11, 12 (C) 1, 3 (D) 31, 33
+   A) 8, 10
+   B) 11, 12
+   C) 1, 3
+   D) 31, 33
+A35: perpendicular
+----------------------------------------------------------------------
+
+Q36: Which of the following numbers is divisible by 11? (A) 1011011 (B) 1111111 (C) 22222222 (D) 3333333
+   A) 1011011
+   B) 1111111
+   C) 22222222
+   D) 3333333
+A36: 6
+----------------------------------------------------------------------
+
+Q37: LCM of 10, 15 and 20 is (A) 30 (B) 60 (C) 90 (D) 180
+   A) 30
+   B) 60
+   C) 90
+   D) 180
+A37: n
+----------------------------------------------------------------------
+
+Q38: LCM of two numbers is 180. Then which of the following is not the HCF of the numbers? (A) 45 (B) 60 (C) 75 (D) 90 In questions 39 to 98 state whether the given statements are true (T) or false (F).
+   A) 45
+   B) 60
+   C) 75
+A38: one
+----------------------------------------------------------------------
+
+Q39: In Roman numeration, a symbol is not repeated more than three times.
+   (no A/B/C/D options detected)
+A39: no
+----------------------------------------------------------------------
+
+Q40: In Roman numeration, if a symbol is repeated, its value is multiplied as many times as it occurs.
+   (no A/B/C/D options detected)
+A40: one
+----------------------------------------------------------------------
+
+Q41: 5555 = 5 × 1000 + 5 × 100 + 5 × 10 + 5 × 1
+   (no A/B/C/D options detected)
+A41: diagonals
+----------------------------------------------------------------------
+
+Q42: 39746 = 3 × 10000 + 9 × 1000 + 7 × 100 + 4 × 10 + 6
+   (no A/B/C/D options detected)
+A42: mid points
+----------------------------------------------------------------------
+
+Q43: 82546 = 8 × 1000 + 2 × 1000 + 5 × 100 + 4 × 10 + 6
+   (no A/B/C/D options detected)
+A43: T
+----------------------------------------------------------------------
+
+Q44: 532235 = 5 × 100000 + 3 × 10000 + 2 × 1000 + 2 × 100 + 3 × 10 + 5 10 EXEMPLAR PROBLEMS UNIT-1
+   (no A/B/C/D options detected)
+A44: F
+----------------------------------------------------------------------
+
+Q45: XXIX = 31
+   (no A/B/C/D options detected)
+A45: T
+----------------------------------------------------------------------
+
+Q46: LXXIV = 74
+   (no A/B/C/D options detected)
+A46: F
+----------------------------------------------------------------------
+
+Q47: The number LIV is greater than LVI.
+   (no A/B/C/D options detected)
+A47: T
+----------------------------------------------------------------------
+
+Q48: The numbers 4578, 4587, 5478, 5487 are in descending order.
+   (no A/B/C/D options detected)
+A48: T
+----------------------------------------------------------------------
+
+Q49: The number 85764 rounded off to nearest hundreds is written as 85700.
+   (no A/B/C/D options detected)
+A49: T
+----------------------------------------------------------------------
+
+Q50: Estimated sum of 7826 and 12469 rounded off to hundreds is 20,000.
+   (no A/B/C/D options detected)
+A50: F
+----------------------------------------------------------------------
+
+Q51: The largest six digit telephone number that can be formed by using digits 5, 3, 4, 7, 0, 8 only once is 875403.
+   (no A/B/C/D options detected)
+A51: T
+----------------------------------------------------------------------
+
+Q52: The number 81652318 will be read as eighty one crore six lakh fifty two thousand three hundred eighteen.
+   (no A/B/C/D options detected)
+A52: F
+----------------------------------------------------------------------
+
+Q53: The largest 4-digit number formed by the digits 6, 7, 0, 9 using each digit only once is 9760.
+   (no A/B/C/D options detected)
+A53: T
+----------------------------------------------------------------------
+
+Q54: Among kilo, milli and centi, the smallest is centi.
+   (no A/B/C/D options detected)
+A54: T
+----------------------------------------------------------------------
+
+Q55: Successor of a one digit number is always a one digit number.
+   (no A/B/C/D options detected)
+A55: F
+----------------------------------------------------------------------
+
+Q56: Successor of a 3-digit number is always a 3-digit number.
+   (no A/B/C/D options detected)
+A56: F
+----------------------------------------------------------------------
+
+Q57: Predecessor of a two digit number is always a two digit number.
+   (no A/B/C/D options detected)
+A57: T
+----------------------------------------------------------------------
+
+Q58: Every whole number has its successor.
+   (no A/B/C/D options detected)
+A58: F
+----------------------------------------------------------------------
+
+Q59: Every whole number has its predecessor.
+   (no A/B/C/D options detected)
+A59: F
+----------------------------------------------------------------------
+
+Q60: Between any two natural numbers, there is one natural number.
+   (no A/B/C/D options detected)
+A60: T
+----------------------------------------------------------------------
+
+Q61: The smallest 4-digit number is the successor of the largest 3-digit number.
+   (no A/B/C/D options detected)
+A61: F
+----------------------------------------------------------------------
+
+Q62: Of the given two natural numbers, the one having more digits is greater.
+   (no A/B/C/D options detected)
+A62: Yes, One line of symmetry.
+----------------------------------------------------------------------
+
+Q63: Natural numbers are closed under addition.
+   (no A/B/C/D options detected)
+A63: AC, BD
+----------------------------------------------------------------------
+
+Q64: Natural numbers are not closed under multiplication.
+   (no A/B/C/D options detected)
+A64: H, I, O, X
+----------------------------------------------------------------------
+
+Q65: Natural numbers are closed under subtraction. NUMBER SYSTEM 11 MATHEMATICS
+   (no A/B/C/D options detected)
+A65: S
+----------------------------------------------------------------------
+
+Q66: Addition is commutative for natural numbers.
+   (no A/B/C/D options detected)
+A66: 20y, where y is height of Empire State Building.
+----------------------------------------------------------------------
+
+Q67: 1 is the identity for addition of whole numbers.
+   (no A/B/C/D options detected)
+A67: 12 hours
+----------------------------------------------------------------------
+
+Q68: 1 is the identity for multiplication of whole numbers.
+   (no A/B/C/D options detected)
+A68: Yes
+----------------------------------------------------------------------
+
+Q69: There is a whole number which when added to a whole number, gives the number itself.
+   (no A/B/C/D options detected)
+A69: Yes
+----------------------------------------------------------------------
+
+Q70: There is a natural number which when added to a natural number, gives the number itself.
+   (no A/B/C/D options detected)
+A70: 54kg and 30kg
+----------------------------------------------------------------------
+
+Q71: If a whole number is divided by another whole number, which is greater than the first one, the quotient is not equal to zero.
+   (no A/B/C/D options detected)
+A71: 1 4 2  kg
+----------------------------------------------------------------------
+
+Q72: Any non-zero whole number divided by itself gives the quotient 1.
+   (no A/B/C/D options detected)
+A72: Yes, Yes, Yes
+----------------------------------------------------------------------
+
+Q73: The product of two whole numbers need not be a whole number.
+   (no A/B/C/D options detected)
+A73: Yes
+----------------------------------------------------------------------
+
+Q74: A whole number divided by another whole number greater than 1 never gives the quotient equal to the former.
+   (no A/B/C/D options detected)
+A74: 1 6
+----------------------------------------------------------------------
+
+Q75: Every multiple of a number is greater than or equal to the number.
+   (no A/B/C/D options detected)
+A75: The cost of pen is 5 times the cost of a pencil.
+----------------------------------------------------------------------
+
+Q76: The number of multiples of a given number is finite.
+   (no A/B/C/D options detected)
+A76: 0.8531
+----------------------------------------------------------------------
+
+Q77: Every number is a multiple of itself.
+   (no A/B/C/D options detected)
+A77: 0.2345
+----------------------------------------------------------------------
+
+Q78: Sum of two consecutive odd numbers is always divisible by 4.
+   (no A/B/C/D options detected)
+A78: 400km
+----------------------------------------------------------------------
+
+Q79: If a number divides three numbers exactly, it must divide their sum exactly.
+   (no A/B/C/D options detected)
+A79: Last year Jay planted 10 more plants than twice the number of plants planted by John.
+----------------------------------------------------------------------
+
+Q80: If a number exactly divides the sum of three numbers, it must exactly divide the numbers separately.
+   (no A/B/C/D options detected)
+A80: One
+----------------------------------------------------------------------
+
+Q81: If a number is divisible both by 2 and 3, then it is divisible by 12.
+   (no A/B/C/D options detected)
+A81: One
+----------------------------------------------------------------------
+
+Q82: A number with three or more digits is divisible by 6, if the number formed by its last two digits (i.e., ones and tens) is divisible by 6.
+   (no A/B/C/D options detected)
+A82: Yes
+----------------------------------------------------------------------
+
+Q83: A number with 4 or more digits is divisible by 8, if the number formed by the last three digits is divisible by 8.
+   (no A/B/C/D options detected)
+A83: Rs 1260
+----------------------------------------------------------------------
+
+Q84: If the sum of the digits of a number is divisible by 3, then the number itself is divisible by 9. 12 EXEMPLAR PROBLEMS UNIT-1
+   (no A/B/C/D options detected)
+A84: 14810
+----------------------------------------------------------------------
+
+Q85: All numbers which are divisible by 4 may not be divisible by 8.
+   (no A/B/C/D options detected)
+A85: 1
+----------------------------------------------------------------------
+
+Q86: The Highest Common Factor of two or more numbers is greater than their Lowest Common Multiple.
+   (no A/B/C/D options detected)
+A86: 3 cups
+----------------------------------------------------------------------
+
+Q87: LCM of two or more numbers is divisible by their HCF.
+   (no A/B/C/D options detected)
+A87: 540
+----------------------------------------------------------------------
+
+Q88: LCM of two numbers is 28 and their HCF is 8.
+   (no A/B/C/D options detected)
+A88: 7 6 4 3 , , , 8 7 5 4
+----------------------------------------------------------------------
+
+Q89: LCM of two or more numbers may be one of the numbers.
+   (no A/B/C/D options detected)
+A89: 33 44
+----------------------------------------------------------------------
+
+Q90: HCF of two or more numbers may be one of the numbers.
+   (no A/B/C/D options detected)
+A90: 60 72
+----------------------------------------------------------------------
+
+Q91: Every whole number is the successor of another whole number.
+   (no A/B/C/D options detected)
+A91: 1 168
+----------------------------------------------------------------------
+
+Q92: Sum of two whole numbers is always less than their product.
+   (no A/B/C/D options detected)
+A92: The perimeter of a triangle is the sum of all its sides.
+----------------------------------------------------------------------
+
+Q93: If the sum of two distinct whole numbers is odd, then their difference also must be odd.
+   (no A/B/C/D options detected)
+A93: The perimeter of a rectangle is twice the sum of its length and breadth.
+----------------------------------------------------------------------
+
+Q94: Any two consecutive numbers are coprime.
+   (no A/B/C/D options detected)
+A94: 2
+----------------------------------------------------------------------
+
+Q95: If the HCF of two numbers is one of the numbers, then their LCM is the other number.
+   (no A/B/C/D options detected)
+A95: 25 24
+----------------------------------------------------------------------
+
+Q96: The HCF of two numbers is smaller than the smaller of the numbers.
+   (no A/B/C/D options detected)
+A96: 1 78
+----------------------------------------------------------------------
+
+Q97: The LCM of two numbers is greater than the larger of the numbers.
+   (no A/B/C/D options detected)
+A97: 1 3
+----------------------------------------------------------------------
+
+Q98: The LCM of two coprime numbers is equal to the product of the numbers. In questions 99 to 151, fill in the blanks to make the statements true.
+   (no A/B/C/D options detected)
+A98: 7 29
+----------------------------------------------------------------------
+
+Q99: (a) 10 million = _____ crore. (b) 10 lakh = _____ million.
+   (no A/B/C/D options detected)
+A99: 1 5 4
+----------------------------------------------------------------------
+
+Q100: (a) 1 metre = _____ millimetres. (b) 1 centimetre = _____ millimetres. (c) 1 kilometre = _____ millimetres.
+   (no A/B/C/D options detected)
+A100: 3 74
+----------------------------------------------------------------------
+
